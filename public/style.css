@@ -1,0 +1,44 @@
+.wrapper{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 180px;
+}
+
+.calcForm{
+    width: 596px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+}
+
+.inputFileds{
+    margin-bottom: 20px;
+}
+
+.input{
+    width: 288px;
+    height: 40px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: #c7c7c7 solid 1px;
+}
+
+.calcBtn{
+    width: 145px;
+    height: 32px;
+    font-weight: 600;
+    background-color: #FFA500;
+    color: #2a2a2a;
+    border: none;
+    border-radius: 20px;
+}
+
+.result{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+}

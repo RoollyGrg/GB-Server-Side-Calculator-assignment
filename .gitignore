@@ -1,0 +1,18 @@
+#ignore dependencies
+/node_modules
+
+#ignore env variable
+.env
+
+#ignore npm/yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+#ignore system files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/

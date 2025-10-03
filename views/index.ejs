@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>a1-calculator</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <section class="wrapper">
+        <!--form to post input data and use operations for calculation-->
+        <form action="/calculate" method="POST" class="calcForm">
+            <div class="inputFileds">
+                <input type="text" name="num1" value="<%= num1 %>" class="input" placeholder="Enter number">
+                <input type="text" name="num2" value="<%= num2 %>" class="input" placeholder="Enter number">
+            </div>
+            <div>
+                <button type="submit" name="operation" value="add" class="calcBtn">Add</button>
+                <button type="submit" name="operation" value="subtract" class="calcBtn">Subtract</button>
+                <button type="submit" name="operation" value="multiply" class="calcBtn">Multiply</button>
+                <button type="submit" name="operation" value="divide" class="calcBtn">Divide</button>
+            </div>
+        </form>
+    </section>
+
+    <!--displays result-->
+    <% if(message){ %>
+        <p class="result">
+            <%= message %>
+        </p>
+        <% } %>
+</body>
+</html>
